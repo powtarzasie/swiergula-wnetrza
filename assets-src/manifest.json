@@ -1,0 +1,154 @@
+{
+  "hero": {
+    "width": 2688,
+    "height": 1520,
+    "variants": [
+      640,
+      1080,
+      1600,
+      2048
+    ]
+  },
+  "s1-korytarz": {
+    "width": 2048,
+    "height": 1360,
+    "variants": [
+      640,
+      1080,
+      1600,
+      2048
+    ]
+  },
+  "s1-kuchnia": {
+    "width": 1360,
+    "height": 2048,
+    "variants": [
+      640,
+      1080,
+      1360
+    ]
+  },
+  "s1-salon": {
+    "width": 2048,
+    "height": 1360,
+    "variants": [
+      640,
+      1080,
+      1600,
+      2048
+    ]
+  },
+  "s1-sypialnia": {
+    "width": 1360,
+    "height": 2048,
+    "variants": [
+      640,
+      1080,
+      1360
+    ]
+  },
+  "s2-lobby": {
+    "width": 2048,
+    "height": 1360,
+    "variants": [
+      640,
+      1080,
+      1600,
+      2048
+    ]
+  },
+  "s2-pokoj": {
+    "width": 1360,
+    "height": 2048,
+    "variants": [
+      640,
+      1080,
+      1360
+    ]
+  },
+  "s2-restauracja": {
+    "width": 2688,
+    "height": 1520,
+    "variants": [
+      640,
+      1080,
+      1600,
+      2048
+    ]
+  },
+  "s3-dom": {
+    "width": 2048,
+    "height": 1360,
+    "variants": [
+      640,
+      1080,
+      1600,
+      2048
+    ]
+  },
+  "s3-fasada": {
+    "width": 1360,
+    "height": 2048,
+    "variants": [
+      640,
+      1080,
+      1360
+    ]
+  },
+  "s3-schody": {
+    "width": 1360,
+    "height": 2048,
+    "variants": [
+      640,
+      1080,
+      1360
+    ]
+  },
+  "s4-fotel": {
+    "width": 1360,
+    "height": 2048,
+    "variants": [
+      640,
+      1080,
+      1360
+    ]
+  },
+  "s4-materia": {
+    "width": 2048,
+    "height": 2048,
+    "variants": [
+      640,
+      1080,
+      1600,
+      2048
+    ]
+  },
+  "s4-mosiadz": {
+    "width": 1360,
+    "height": 2048,
+    "variants": [
+      640,
+      1080,
+      1360
+    ]
+  },
+  "s4-zaslona": {
+    "width": 2048,
+    "height": 1360,
+    "variants": [
+      640,
+      1080,
+      1600,
+      2048
+    ]
+  },
+  "portret": {
+    "width": 1122,
+    "height": 1402,
+    "variants": [
+      640,
+      1080,
+      1122
+    ]
+  }
+}

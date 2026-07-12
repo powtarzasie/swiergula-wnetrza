@@ -1,0 +1,24 @@
+{
+  "name": "swiergula-wnetrza",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Mariusz Świergula — fotografia wnętrz i architektury. Premium landing page.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "images": "node scripts/optimize.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.2.5",
+    "@fontsource-variable/fraunces": "^5.2.5",
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "gsap": "^3.12.7",
+    "lenis": "^1.1.20"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5",
+    "vite": "^6.3.5"
+  }
+}

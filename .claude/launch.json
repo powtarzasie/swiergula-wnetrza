@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "swiergula-wnetrza",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "C:\\Claude_NEW\\fotorgrafia 2\\swiergula-wnetrza",
+      "port": 5173
+    }
+  ]
+}

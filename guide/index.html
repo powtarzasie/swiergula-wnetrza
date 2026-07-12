@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Przewodnik po projekcie — Mariusz Świergula · Wnętrza</title>
+  <meta name="description" content="Dokumentacja techniczna i projektowa strony fotografii wnętrz i architektury: technologie, koncepcja, struktura zasobów, edycja treści." />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="/swiergula-wnetrza/favicon.svg" type="image/svg+xml" />
+  <script type="module" crossorigin src="/swiergula-wnetrza/assets/main-BRUcPKm-.js"></script>
+  <link rel="stylesheet" crossorigin href="/swiergula-wnetrza/assets/main-CI8wflv9.css">
+  <link rel="stylesheet" crossorigin href="/swiergula-wnetrza/assets/guide-BFcuOxZ6.css">
+</head>
+<body class="guide">
+  <header class="guide-head">
+    <a class="guide-back" href="../">← Wróć na stronę</a>
+    <p class="label">Dokumentacja projektu</p>
+    <h1>Jak powstała ta strona</h1>
+    <p class="guide-lede">Przewodnik dla osoby, która będzie rozwijać, edytować lub utrzymywać stronę <em>Mariusz Świergula — fotografia wnętrz i&nbsp;architektury</em>.</p>
+  </header>
+
+  <main class="guide-main">
+
+    <section>
+      <h2>01 · Koncepcja</h2>
+      <p>Strona została zaprojektowana jako <strong>cyfrowa monografia architektoniczna</strong> — nie szablonowe portfolio fotografa. Trzy decyzje definiują jej charakter:</p>
+      <ul>
+        <li><strong>Ekspozycja zamiast przejść.</strong> Zdjęcia nie „wjeżdżają" na ekran — <em>naświetlają się</em> jak odbitka w ciemni (rampa jasności i kontrastu przy wejściu w kadr). To samo dzieje się z obrazem hero po załadowaniu strony.</li>
+        <li><strong>System tablic.</strong> Każda fotografia jest „tablicą" (T.01–T.14) z podpisem w kroju monospace — jak plansze w publikacji architektonicznej. Serie (S.01–S.04) porządkują portfolio tematycznie, a nie chronologicznie.</li>
+        <li><strong>Błękit pruski jako jedyny akcent.</strong> Cyjanotypia — pierwowzór „blueprintu" — była procesem fotograficznym. Ten odcień łączy więc fotografię z rysunkiem architektonicznym. Występuje wyłącznie w drobnych elementach: numeracji, łączach, przycisku CTA i rysunku aksonometrycznym.</li>
+      </ul>
+      <p>Paleta pochodzi z materiałów, które fotografuje się we wnętrzach: wapno (<code>#E9E7E1</code>), głębszy mineralny odcień (<code>#DEDBD3</code>), ciepła czerń (<code>#1B1A17</code>), ciemnia (<code>#151411</code>) i błękit pruski (<code>#2E4A66</code> / <code>#9DB4C8</code> na ciemnym tle). Typografia: <strong>Fraunces</strong> (nagłówki, optyczny rozmiar zmienny), <strong>Archivo</strong> (tekst), <strong>IBM Plex Mono</strong> (podpisy tablic, etykiety, numeracja).</p>
+    </section>
+
+    <section>
+      <h2>02 · Wpływ istniejącej marki</h2>
+      <p>Strona jest osobnym bytem względem serwisu ślubno-rodzinnego, ale świadomie dziedziczy jego DNA:</p>
+      <ul>
+        <li>hasło <em>„Historie zapisane światłem i emocjami"</em> zostało przełożone na język architektury: <em>„Architektura, zapisana światłem"</em>;</li>
+        <li>filozofia <em>„Patrzę uważniej"</em> wraca w sekcji „O mnie" i w manifeście — cierpliwość i czekanie na światło to most między fotografią ludzi a fotografią przestrzeni;</li>
+        <li>dane kontaktowe, portret i informacje o sprzęcie (Sony α7R V, optyka G Master) pochodzą z istniejącej strony;</li>
+        <li>spokojny, uważny ton komunikacji został zachowany — bez pustych sloganów „luksusu".</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>03 · Technologie</h2>
+      <table>
+        <tr><th>Warstwa</th><th>Narzędzie</th><th>Rola</th></tr>
+        <tr><td>Budowanie / dev server</td><td>Vite 6</td><td>szybki serwer deweloperski, produkcyjny build (strona główna + <code>/guide</code>)</td></tr>
+        <tr><td>Znaczniki i style</td><td>semantyczny HTML + czysty CSS</td><td>bez frameworka — pełna kontrola nad typografią i siatką 12-kolumnową</td></tr>
+        <tr><td>Płynne przewijanie</td><td>Lenis</td><td>wyciszony, „ciężki" scroll premium</td></tr>
+        <tr><td>Animacje</td><td>GSAP + ScrollTrigger</td><td>sekwencja hero, paralaksa, kreślenie rysunku aksonometrycznego</td></tr>
+        <tr><td>Odsłony przy scrollu</td><td>IntersectionObserver</td><td>efekt „naświetlania" zdjęć i uniesienia tekstów (bez bibliotek)</td></tr>
+        <tr><td>Fonty</td><td>Fontsource (Fraunces, Archivo, IBM Plex Mono)</td><td>samodzielny hosting, podzbiory z polskimi znakami</td></tr>
+        <tr><td>Obrazy</td><td>sharp (skrypt <code>npm run images</code>)</td><td>warianty AVIF / WebP / JPG w 4 szerokościach + manifest wymiarów</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>04 · Struktura zasobów — co jest oryginalne, a co wygenerowane</h2>
+      <div class="guide-callout">
+        <p><strong>Ważne:</strong> wszystkie fotografie wnętrz w portfolio (pliki <code>hero</code>, <code>s1-*</code>, <code>s2-*</code>, <code>s3-*</code>, <code>s4-*</code>) zostały <strong>wygenerowane modelem GPT Image 2</strong> (Higgsfield) jako spójny stylistycznie materiał demonstracyjny układu. <strong>Nie przedstawiają zrealizowanych zleceń</strong> i przed komercyjnym startem strony powinny zostać zastąpione oryginalnymi fotografiami.</p>
+      </div>
+      <ul>
+        <li><strong>Oryginalne:</strong> portret fotografa (<code>assets-src/brand/portret.png</code> → <code>public/images/brand/</code>), dane kontaktowe, informacje o sprzęcie, ton marki.</li>
+        <li><strong>Wygenerowane:</strong> 15 obrazów wnętrz i architektury (<code>assets-src/generated/</code> → <code>public/images/generated/</code>). Katalog zawiera własny <code>README.md</code> z tym samym zastrzeżeniem.</li>
+      </ul>
+      <pre>swiergula-wnetrza/
+├─ index.html            ← cała treść strony głównej
+├─ guide/index.html      ← ta dokumentacja (/guide)
+├─ src/
+│  ├─ main.js            ← ruch, lightbox, menu, formularz
+│  ├─ guide.js           ← wejście strony /guide
+│  └─ styles/main.css    ← system projektowy (tokeny na górze pliku)
+├─ scripts/optimize.mjs  ← pipeline obrazów (sharp)
+├─ assets-src/
+│  ├─ brand/             ← materiały ORYGINALNE (portret)
+│  ├─ generated/         ← obrazy WYGENEROWANE (GPT Image 2, pełne rozmiary)
+│  └─ manifest.json      ← wymiary wszystkich obrazów po optymalizacji
+└─ public/images/        ← gotowe warianty AVIF/WebP/JPG (nie edytować ręcznie)</pre>
+    </section>
+
+    <section>
+      <h2>05 · Animacje — jak powstały</h2>
+      <ul>
+        <li><strong>Sekwencja hero:</strong> GSAP-owa oś czasu — obraz przechodzi od niedoświetlenia do pełnej ekspozycji (animacja <code>filter: brightness/contrast</code>), potem kolejno unoszą się nadtytuł, tytuł i lead.</li>
+        <li><strong>„Naświetlanie" zdjęć:</strong> klasa <code>.exposure</code> w CSS + IntersectionObserver dodający <code>.is-developed</code>. Czysta kompozycja CSS, bez JS w pętli.</li>
+        <li><strong>Rysunek aksonometryczny:</strong> linie SVG kreślone techniką <code>stroke-dasharray/dashoffset</code> (GSAP + ScrollTrigger), potem wjeżdża snop światła i etykiety.</li>
+        <li><strong>Paralaksa hero</strong> i płynny scroll: ScrollTrigger + Lenis.</li>
+        <li><strong>Dostępność:</strong> przy <code>prefers-reduced-motion: reduce</code> wszystkie animacje są wyłączone, treść widoczna od razu; to samo przy wyłączonym JavaScript (<code>&lt;noscript&gt;</code>).</li>
+      </ul>
+      <p>Nie użyto animacji wideo (Higgsfield/Kling) — statyczna fotografia z efektem ekspozycji lepiej służy tej marce niż ruch filmowy; decyzję można zmienić, podmieniając medium hero na <code>&lt;video&gt;</code>.</p>
+    </section>
+
+    <section>
+      <h2>06 · Uruchomienie projektu</h2>
+      <pre>cd "C:\Claude_NEW\fotorgrafia 2\swiergula-wnetrza"
+npm install          # instalacja zależności (jednorazowo)
+npm run dev          # serwer deweloperski → http://localhost:5173
+npm run build        # wersja produkcyjna do katalogu dist/
+npm run preview      # podgląd wersji produkcyjnej</pre>
+      <p>Strona główna: <code>http://localhost:5173/</code> · ta dokumentacja: <code>http://localhost:5173/guide/</code></p>
+    </section>
+
+    <section>
+      <h2>07 · Podmiana zdjęć portfolio</h2>
+      <ol>
+        <li>Umieść oryginalny plik (JPG/PNG, najlepiej ≥ 2048 px szerokości) w <code>assets-src/generated/</code> — lub docelowo w osobnym katalogu np. <code>assets-src/projects/</code> — pod istniejącą nazwą, np. <code>s1-salon.png</code>. Zachowaj proporcje kadru: poziome 3:2, pionowe 2:3, kwadrat 1:1, panorama 16:9.</li>
+        <li>Uruchom <code>npm run images</code> — powstaną wszystkie warianty AVIF/WebP/JPG.</li>
+        <li>Jeśli zmieniasz proporcje zdjęcia, popraw w <code>index.html</code> atrybuty <code>width</code>/<code>height</code> danego <code>&lt;img&gt;</code> (realne wymiary znajdziesz w <code>assets-src/manifest.json</code>) oraz odnośnik <code>data-full</code> przycisku.</li>
+        <li>Zaktualizuj podpis w <code>&lt;figcaption&gt;</code> i tekst alternatywny <code>alt</code>.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>08 · Edycja treści i kontaktu</h2>
+      <ul>
+        <li><strong>Wszystkie teksty</strong> strony głównej znajdują się w jednym pliku: <code>index.html</code>. Sekcje są wyraźnie oznaczone komentarzami (<code>HERO</code>, <code>MANIFEST</code>, <code>PORTFOLIO</code>, <code>PODEJŚCIE</code>, <code>ZAKRES</code>, <code>PROCES</code>, <code>O MNIE</code>, <code>KONTAKT</code>).</li>
+        <li><strong>Dane kontaktowe</strong> (e-mail, telefon) występują w: nawigacji mobilnej, sekcji kontakt, stopce oraz w <code>src/main.js</code> (adres, na który formularz komponuje wiadomość — stała w funkcji obsługi <code>submit</code>).</li>
+        <li><strong>Formularz</strong> działa bez backendu: waliduje pola i otwiera program pocztowy z gotową, ustrukturyzowaną wiadomością (<code>mailto:</code>). Podpinając backend/usługę (np. Formspree), podmień obsługę <code>submit</code> w <code>src/main.js</code>.</li>
+        <li><strong>Kolory i typografia:</strong> wszystkie tokeny na początku <code>src/styles/main.css</code> (sekcja <code>:root</code>).</li>
+        <li><strong>Opinie klientów:</strong> strona celowo nie zawiera zmyślonych referencji. Po zebraniu prawdziwych opinii dodaj sekcję między „Proces" a „O mnie".</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>09 · Dodawanie nowych serii / projektów</h2>
+      <ol>
+        <li>Skopiuj w <code>index.html</code> cały blok <code>&lt;article class="series" id="seria-04"&gt;…&lt;/article&gt;</code> i nadaj mu kolejny numer (S.05, id <code>seria-05</code>).</li>
+        <li>Dodaj zdjęcia do <code>assets-src/</code> i przepuść przez <code>npm run images</code>.</li>
+        <li>Układ kadrów w serii kontrolują klasy <code>.s0X-a…d</code> w <code>main.css</code> (pozycje na 12-kolumnowej siatce). Skopiuj istniejący zestaw i dostosuj kolumny/odsunięcia.</li>
+        <li>Kontynuuj numerację tablic (T.15, T.16…) w podpisach.</li>
+      </ol>
+    </section>
+
+    <footer class="guide-foot">
+      <p>Projekt i realizacja: Claude (Fable 5) · lipiec 2026 · Wygenerowane obrazy: GPT Image 2 (Higgsfield) · Strona marki: Mariusz Świergula Fotografia</p>
+    </footer>
+  </main>
+</body>
+</html>
